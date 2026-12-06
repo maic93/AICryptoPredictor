@@ -75,5 +75,12 @@
     "best_coin": "SOL-USD",
     "worst_coin": "DOT-USD",
     "portfolio_ret": -2.135751344081291
+  },
+  {
+    "date": "2026-12-06",
+    "week": 12,
+    "best_coin": "ADA-USD",
+    "worst_coin": "BTC-USD",
+    "portfolio_ret": -16.64151090201394
   }
 ]
