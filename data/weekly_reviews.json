@@ -96,5 +96,12 @@
     "best_coin": "ADA-USD",
     "worst_coin": "BTC-USD",
     "portfolio_ret": 7.982001955527594
+  },
+  {
+    "date": "2026-12-27",
+    "week": 13,
+    "best_coin": "BTC-USD",
+    "worst_coin": "DOT-USD",
+    "portfolio_ret": 4.117893353808122
   }
 ]
